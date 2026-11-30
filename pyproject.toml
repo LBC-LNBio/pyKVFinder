@@ -60,7 +60,7 @@ classifiers = [
 dependencies = [
     "numpy>=2.0.0,<2.6.0",
     "matplotlib>=3.10.0,<3.11.0",
-    "plotly>=7.0.0,<7.2.0",
+    "plotly>=7.0.0,<7.3.0",
     "tomlkit>=0.14.0",
 ]
 dynamic = ["version"]
